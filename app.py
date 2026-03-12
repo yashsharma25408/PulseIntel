@@ -4,7 +4,7 @@ import numpy as np
 import plotly.graph_objects as go
 from sklearn.tree import DecisionTreeClassifier
 
-st.set_page_config(page_title="Predictive Pulse", layout="wide")
+st.set_page_config(page_title="PulseIntel", layout="wide")
 
 st.title("🫀 Predictive Pulse: AI Blood Pressure Risk Analyzer")
 
